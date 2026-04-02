@@ -1,0 +1,3 @@
+# Este projeto usa apenas bibliotecas da biblioteca padrão do Python.
+# tkinter normalmente já vem com a instalação padrão do Python.
+# Nenhuma dependência externa é necessária.
